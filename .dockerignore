@@ -1,0 +1,5 @@
+.git
+build
+*.so
+examples/minimal
+examples/Instance_Meshes*
